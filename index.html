@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador Plan Empleados</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/app.js"></script>
+</head>
+
+<body>
+
+    <h1>🏦 Simulador de Préstamo – Plan Empleados</h1>
+    <p>Simulá tu préstamo y conocé el valor estimado de tus cuotas.</p>
+
+    <!-- FORMULARIO PRINCIPAL -->
+    <section class="card">
+        <h2>Datos del solicitante</h2>
+
+        <form id="form-simulador">
+            <label>
+                Nombre:
+                <input type="text" id="nombre" required>
+            </label>
+
+            <label>
+                Sueldo mensual:
+                <input type="number" id="sueldo" min="0" required>
+            </label>
+
+            <label>
+                Monto solicitado (50.000 a 100.000):
+                <input type="number" id="monto" min="50000" max="100000" required>
+            </label>
+
+            <label>
+                Cantidad de cuotas:
+                <select id="cuotas">
+                    <option value="6">6 cuotas</option>
+                    <option value="12">12 cuotas</option>
+                    <option value="24">24 cuotas</option>
+                    <option value="36">36 cuotas</option>
+                </select>
+            </label>
+
+            <button type="submit" class="btn">Simular préstamo</button>
+        </form>
+    </section>
+
+    <!-- RESULTADO -->
+    <section class="card" id="resultado-section" style="display:none;">
+        <h2>Resultado de la simulación</h2>
+        <div id="resultado"></div>
+    </section>
+
+    <!-- HISTORIAL -->
+    <section class="card">
+        <h2>Historial de simulaciones</h2>
+        <div id="historial"></div>
+        <button id="borrarHistorial" class="btn-del">Borrar historial</button>
+    </section>
+
+</body>
+</html>
